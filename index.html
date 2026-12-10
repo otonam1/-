@@ -280,7 +280,7 @@
       color: #2c5f2c;
     }
 
-        /* ----- GITHUB DISCUSSIONS (giscus) ----- */
+    /* ----- GITHUB DISCUSSIONS (giscus) ----- */
     .discussions-embed {
       padding: 16px;
       background: #f4faf4;
@@ -303,21 +303,17 @@
       margin: 0;
     }
 
-    /* Обертка для giscus, чтобы сделать внутренние отступы */
+    /* Обертка для giscus, чтобы сделать внутренние отступы и рамку */
     .giscus-wrapper {
       background: #ffffff;
       padding: 12px;
       border: 1px solid #c9dfc9;
       border-radius: 4px;
-      /* Фиксируем минимальную высоту, чтобы при загрузке не прыгала страница */
-      min-height: 300px; 
-    }
-
-    /* === ПЕРЕОПРЕДЕЛЕНИЕ ТЕМЫ GISCUS === */
-    /* Передаем цвета giscus через переменные окружения */
-    .giscus-wrapper {
+      min-height: 300px; /* Чтобы страница не прыгала при загрузке */
+      
+      /* ПЕРЕОПРЕДЕЛЕНИЕ ТЕМЫ GISCUS */
       --color-canvas-default: #ffffff;       /* Фон основной области */
-      --color-canvas-subtle: #f4faf4;        /* Фон для вложенных блоков (например, цитат) */
+      --color-canvas-subtle: #f4faf4;        /* Фон для вложенных блоков */
       --color-border-default: #c9dfc9;       /* Цвет рамок */
       --color-border-muted: #eaf3ea;         /* Цвет тонких линий */
       
@@ -325,13 +321,14 @@
       --color-fg-muted: #5a7a5a;             /* Цвет второстепенного текста */
       
       --color-accent-fg: #1d5b2e;            /* Цвет ссылок */
-      --color-accent-emphasis: #3a7d3a;      /* Цвет кнопок (Войти через GitHub) */
+      --color-accent-emphasis: #3a7d3a;      /* Цвет акцентов */
       
       --color-btn-primary-bg: #3a7d3a;       /* Фон кнопки входа */
       --color-btn-primary-text: #ffffff;     /* Текст кнопки входа */
       --color-btn-primary-border: #2c5f2c;   /* Рамка кнопки входа */
       --color-btn-primary-hover-bg: #2c5f2c; /* Кнопка при наведении */
     }
+
     /* ----- STATS / FOOTER BAR ----- */
     .stat-bar {
       background: #c4ddc4;
@@ -368,16 +365,6 @@
     /* ----- UTILITY ----- */
     .forum-table tbody tr:hover {
       background-color: #eaf5ea;
-    }
-
-    .unread-dot {
-      display: inline-block;
-      width: 6px;
-      height: 6px;
-      background: #3a7d3a;
-      border-radius: 50%;
-      margin-right: 4px;
-      vertical-align: middle;
     }
   </style>
 </head>
@@ -529,7 +516,7 @@
     </tbody>
   </table>
 
-    <!-- GITHUB DISCUSSIONS (giscus) -->
+  <!-- GITHUB DISCUSSIONS (giscus) -->
   <div class="discussions-embed">
     <div class="discussions-header">
       <span class="forum-icon">💬</span> 
@@ -537,21 +524,22 @@
     </div>
     
     <div class="giscus-wrapper">
+      <!-- ВСТАВЬТЕ СЮДА СВОИ ДАННЫЕ: repo-id и category-id -->
       <script src="https://giscus.app/client.js"
-              data-repo="otonom1/-"
-              data-repo-id="ВАШ_REPO_ID" 
-              data-category="General"
-              data-category-id="ВАШ_CATEGORY_ID"
-              data-mapping="pathname"
-              data-strict="0"
-              data-reactions-enabled="1"
-              data-emit-metadata="0"
-              data-input-position="bottom"
-              data-theme="light"
-              data-lang="ru"
-              crossorigin="anonymous"
-              async>
-      </script>
+        data-repo="otonam1/-"
+        data-repo-id="R_kgDOWObglg"
+        data-category="General"
+        data-category-id="DIC_kwDOWObgls4DNJQ2"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="ru"
+        crossorigin="anonymous"
+        async>
+</script>
     </div>
   </div>
 
