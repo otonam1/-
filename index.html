@@ -280,22 +280,58 @@
       color: #2c5f2c;
     }
 
-    /* ----- DISCUSSIONS EMBED (giscus) ----- */
+        /* ----- GITHUB DISCUSSIONS (giscus) ----- */
     .discussions-embed {
       padding: 16px;
       background: #f4faf4;
       border-top: 1px solid #b7d3b7;
     }
 
-    .discussions-embed h3 {
-      font-size: 13px;
-      color: #1d4a1d;
-      margin-bottom: 10px;
-      font-weight: 700;
+    .discussions-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
       border-bottom: 1px solid #c9dfc9;
-      padding-bottom: 6px;
+      padding-bottom: 8px;
     }
 
+    .discussions-header h3 {
+      font-size: 13px;
+      color: #1d4a1d;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    /* Обертка для giscus, чтобы сделать внутренние отступы */
+    .giscus-wrapper {
+      background: #ffffff;
+      padding: 12px;
+      border: 1px solid #c9dfc9;
+      border-radius: 4px;
+      /* Фиксируем минимальную высоту, чтобы при загрузке не прыгала страница */
+      min-height: 300px; 
+    }
+
+    /* === ПЕРЕОПРЕДЕЛЕНИЕ ТЕМЫ GISCUS === */
+    /* Передаем цвета giscus через переменные окружения */
+    .giscus-wrapper {
+      --color-canvas-default: #ffffff;       /* Фон основной области */
+      --color-canvas-subtle: #f4faf4;        /* Фон для вложенных блоков (например, цитат) */
+      --color-border-default: #c9dfc9;       /* Цвет рамок */
+      --color-border-muted: #eaf3ea;         /* Цвет тонких линий */
+      
+      --color-fg-default: #2b3a2b;           /* Основной цвет текста */
+      --color-fg-muted: #5a7a5a;             /* Цвет второстепенного текста */
+      
+      --color-accent-fg: #1d5b2e;            /* Цвет ссылок */
+      --color-accent-emphasis: #3a7d3a;      /* Цвет кнопок (Войти через GitHub) */
+      
+      --color-btn-primary-bg: #3a7d3a;       /* Фон кнопки входа */
+      --color-btn-primary-text: #ffffff;     /* Текст кнопки входа */
+      --color-btn-primary-border: #2c5f2c;   /* Рамка кнопки входа */
+      --color-btn-primary-hover-bg: #2c5f2c; /* Кнопка при наведении */
+    }
     /* ----- STATS / FOOTER BAR ----- */
     .stat-bar {
       background: #c4ddc4;
