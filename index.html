@@ -303,30 +303,13 @@
       margin: 0;
     }
 
-    /* Обертка для giscus, чтобы сделать внутренние отступы и рамку */
+    /* Обертка для giscus */
     .giscus-wrapper {
       background: #ffffff;
       padding: 12px;
       border: 1px solid #c9dfc9;
       border-radius: 4px;
       min-height: 300px; /* Чтобы страница не прыгала при загрузке */
-      
-      /* ПЕРЕОПРЕДЕЛЕНИЕ ТЕМЫ GISCUS */
-      --color-canvas-default: #ffffff;       /* Фон основной области */
-      --color-canvas-subtle: #f4faf4;        /* Фон для вложенных блоков */
-      --color-border-default: #c9dfc9;       /* Цвет рамок */
-      --color-border-muted: #eaf3ea;         /* Цвет тонких линий */
-      
-      --color-fg-default: #2b3a2b;           /* Основной цвет текста */
-      --color-fg-muted: #5a7a5a;             /* Цвет второстепенного текста */
-      
-      --color-accent-fg: #1d5b2e;            /* Цвет ссылок */
-      --color-accent-emphasis: #3a7d3a;      /* Цвет акцентов */
-      
-      --color-btn-primary-bg: #3a7d3a;       /* Фон кнопки входа */
-      --color-btn-primary-text: #ffffff;     /* Текст кнопки входа */
-      --color-btn-primary-border: #2c5f2c;   /* Рамка кнопки входа */
-      --color-btn-primary-hover-bg: #2c5f2c; /* Кнопка при наведении */
     }
 
     /* ----- STATS / FOOTER BAR ----- */
@@ -524,7 +507,7 @@
     </div>
     
     <div class="giscus-wrapper">
-      <!-- ВСТАВЬТЕ СЮДА СВОИ ДАННЫЕ: repo-id и category-id -->
+      <!-- ЗАМЕНИТЕ ВАШ_REPO_ID и ВАШ_CATEGORY_ID НА СВОИ ЗНАЧЕНИЯ -->
       <script src="https://giscus.app/client.js"
         data-repo="otonam1/-"
         data-repo-id="R_kgDOWObglg"
